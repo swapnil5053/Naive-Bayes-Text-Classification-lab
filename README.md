@@ -52,8 +52,8 @@ P(word | class) = (count(word, class) + α) / (total_words_in_class + α × voca
 ## Installation
 
 ```bash
-git clone https://github.com/swapnil5053/Naive-Bayes-Text-Classification-lab.git
-cd Naive-Bayes-Text-Classification-lab-main
+git clone https://github.com/swapnil5053/Naive-bayes-from-scratch.git
+cd Naive-bayes-from-scratch-main
 pip install numpy>=1.21.0 pandas>=1.3.0 scikit-learn>=1.0.0 scipy>=1.7.0 rich>=10.0.0
 ```
 
